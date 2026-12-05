@@ -1,112 +1,124 @@
 {
   "site": "wiki",
-  "tag": "wiki-ca790ad",
-  "commit": "ca790adbef131605fa25ed9b7e7016d6393df3d9",
-  "generatedAt": "2026-10-30T16:43:17.602Z",
+  "tag": "wiki-789780c",
+  "commit": "789780cc0411108407c0ca92e126b2c3f5165adf",
+  "generatedAt": "2026-12-05T05:50:06.181Z",
   "files": {
-    "wiki/_next/static/chunks/09b2qott17j16.js": {
-      "sha384": "TL/+UehslkqeiicEDghTG+e56xPE2JnZIcdaVQw4kPTJR0j1ZH/2hUu7ZjQ22EY6",
-      "bytes": 125182
+    "wiki/_next/static/423AOAmO6cS2DB_M3OrwC/_buildManifest.js": {
+      "sha384": "hZVbS9PVl70IqiaNQWdJ7a+tcFfrbcw+ECdrgHUHH6xCjg7eITfutZp03ch2BCKz",
+      "bytes": 364
     },
-    "wiki/_next/static/chunks/0cco5lmnf5yci.js": {
-      "sha384": "g16ZNZpFEuaTlwlbRSqp3T4GfwC5eSlt//j5FqWtUx81vWd8GpyynSzqkAvOLRle",
-      "bytes": 54984
+    "wiki/_next/static/423AOAmO6cS2DB_M3OrwC/_clientMiddlewareManifest.js": {
+      "sha384": "FydDAC1UDIxpwcrmue95P5vRCO20eynViUoChMeytNUbCT3HHGva5hPDru9bl5H+",
+      "bytes": 96
+    },
+    "wiki/_next/static/423AOAmO6cS2DB_M3OrwC/_ssgManifest.js": {
+      "sha384": "jnCHeoDJknyh1Uc1Amkm2k7/m4ljprA2WG15tfzmCtoLmMUX+2kUgvNSxYe1ikOK",
+      "bytes": 111
+    },
+    "wiki/_next/static/chunks/039b2uykstso8.js": {
+      "sha384": "XelTkqsEzHaCGGcoy6kNCRa5isppknM1Uw/H6SJ59O4XZ4B3jqMTlzr17s6UlfWZ",
+      "bytes": 113492
+    },
+    "wiki/_next/static/chunks/050keilxejz3u.js": {
+      "sha384": "kQQ44AIdVXYGKyadaVK72suzaltgGVzifGc1dM+UdUAqIrG/gZkBFklYOMyxVK8V",
+      "bytes": 56785
+    },
+    "wiki/_next/static/chunks/092r-mewpaf3q.js": {
+      "sha384": "hGZvWdlYpejQHD7Gvk7AYt2WORSDovVtkJPZqBFHSoDvbpIg/4BjxUnWSCfWdZmR",
+      "bytes": 229052
     },
     "wiki/_next/static/chunks/0cz1d0mv5g_q7.js": {
       "sha384": "w1OChgUsMz6Qk5chKcfnqibG8VNLM2FcpIoMlpX/PTNfc9SE68eLEzTKv7bV3aY7",
       "bytes": 112594
     },
-    "wiki/_next/static/chunks/1-fibdkr3wypg.js": {
-      "sha384": "XM1qzDpZjLxDjyuTKW5epXlPdbS6LmT+UwOYt+WVQruHAGXDCebljxJYwm9AzCXj",
-      "bytes": 163870
+    "wiki/_next/static/chunks/0q0qs_smigh9x.js": {
+      "sha384": "TphKpOJsW/zJ8fhjLujykFkd1em+xd89hfJfYPVRN6j8aZnQ/Bm0suij2Wgm0icf",
+      "bytes": 807
     },
-    "wiki/_next/static/chunks/167-skbs4lhq8.js": {
-      "sha384": "8d9L8ZZDnBPMRsM1wVjnMs1Ojvx0L8h5fn6PlguLqT60hp2+OiH0mkR3HyvRWeVC",
-      "bytes": 69459
+    "wiki/_next/static/chunks/1027c2h9x_mql.js": {
+      "sha384": "chVt7z7Dtcz0/t8qJoFMrhxXSLx3AjdK8duoeFMxzAitdIBQYAhF9BpNDzzL/WBS",
+      "bytes": 1772
     },
-    "wiki/_next/static/chunks/1_dfzfqr_gybt.js": {
-      "sha384": "grLfDqPyzSCSMpymsTKHL73Ofye2/jw2OncoC28t0eva3PeI9gFDgr72gRGq+FZK",
-      "bytes": 1820
+    "wiki/_next/static/chunks/1eyb3r_ru0_af.js": {
+      "sha384": "1PMU4YXWLTqEh0qhqRAmStzObfXVqncheBHvDP2cfwYV8IHBEpuUmiLpHGpaaqEf",
+      "bytes": 1823
     },
-    "wiki/_next/static/chunks/1ckvzn7sfprko.js": {
-      "sha384": "bgiKiOGzwuqkeyK8DZ3h5OizoO7GxFd/o5sKUpKj4AaN/F7iYzTyl2wWREFiLaYI",
-      "bytes": 5584
+    "wiki/_next/static/chunks/1fn13__x_t916.js": {
+      "sha384": "kjWPQw6+DAVDbibzNZdG0OO/yitHqnU/sUR+28QhgeFj93mrMRnOA87KFdqXk7Y0",
+      "bytes": 32958
     },
-    "wiki/_next/static/chunks/1jgsbvu9b51-l.js": {
-      "sha384": "Rn3rUX7w9/qZLqQhril18eUGuXrPGGBLAcyoz/7g82WMKsECFRMeWgXKxCWEXmaK",
+    "wiki/_next/static/chunks/1pcw6gskne7pf.js": {
+      "sha384": "+nu7SksCViyfsEb7asK+HvNGIU8kqnF1CdbvgTBw0dhakANB9A+CrmqMaZp6cLM1",
+      "bytes": 5600
+    },
+    "wiki/_next/static/chunks/1y1_-hmb6el3a.js": {
+      "sha384": "jLfoqFFGgS7Bkdb0KjfDbmXD3FbuI48wyynTEWqVaVSjjGUyBcvoeJ8ZYeazsbrv",
+      "bytes": 32415
+    },
+    "wiki/_next/static/chunks/1yh6r1l3z0n9x.js": {
+      "sha384": "bxa/hfxqPLgD9ESI+7RuCkpSf9h7x+M8DBPFWvAMtj4l8GLehnMpv5VxBWbQWuE1",
       "bytes": 281
     },
-    "wiki/_next/static/chunks/1ojnf8ao55dvd.js": {
-      "sha384": "yAqA5TK/lc54qqS5o9MD9MRX/id549qmFltjx67NfM545LaQ9SFRkoOMI1/9w4Ub",
+    "wiki/_next/static/chunks/20d0feczsrv99.js": {
+      "sha384": "UkE+pfeUAn/MorTCqk5MwzSCESBTMXa1kgYNtLLp83t93GoCKG7KOs5zyr0w+AWu",
+      "bytes": 199225
+    },
+    "wiki/_next/static/chunks/20oleq-mu2w_z.js": {
+      "sha384": "ltV336nhXodr+hluMvjxmIWIg31jVvozprCwKNpNmznOAlAW4sHE+2lsw3hudGZU",
       "bytes": 82088
     },
-    "wiki/_next/static/chunks/1unopekikhdk0.js": {
-      "sha384": "tKHnniGEBZ132mh/yV9WhnDjtqvGoPjgZct0nyTBgGda4o5Lbj854OB2k3VZh2bY",
-      "bytes": 806
-    },
-    "wiki/_next/static/chunks/216iyidhmrh3u.js": {
-      "sha384": "+U3iGQudDMXQ4HY5RUj6QOcvEprQgADMRHeetVi/BtQ6WYXRRef1JlrX6TQ0VrxX",
-      "bytes": 229597
+    "wiki/_next/static/chunks/229zn38snn0fz.js": {
+      "sha384": "MeEQ8lchE8tt1nyktGo3hjztGgk4doIrckK2xQKu2k8AZ/cnBWsH07UJzxro+Qbj",
+      "bytes": 791
     },
     "wiki/_next/static/chunks/29ypoufc7rf0n.js": {
       "sha384": "YIgDyDhJWsgfHwNcMxWV2+H9AswtbPDfugrBFPVqzrEn6xX/NIApQZn53hPTEUbG",
       "bytes": 286
     },
-    "wiki/_next/static/chunks/2g2h-4u3nfezi.js": {
-      "sha384": "Sc6ekK757E0MtGQffZ/3cM4XaTzZpQnj8+XNYVT+NAmzKebNZt8KVlbIoqr2VqEi",
-      "bytes": 791
+    "wiki/_next/static/chunks/2h9lbudirujtj.js": {
+      "sha384": "9F1ZKd+CSSR6DWeMMl3c5yqn7fy9DUi+iA1L5UfHldaBVomv1GFI+h28jCiHKE3I",
+      "bytes": 128847
     },
-    "wiki/_next/static/chunks/2hj_ep8l8vys0.css": {
-      "sha384": "+LorrMvtSraMt5jqY/PG59ASF1k2NjkQOkTIwiQ65KRHBaLqh+aaDKnbRh8qIREL",
-      "bytes": 132423
-    },
-    "wiki/_next/static/chunks/2lmu4vdshv8v2.js": {
-      "sha384": "b5rt6yQDZoKuqGMBC+dK2irlzc/JbgLh/to1wLl94Ft2wcpoJgaYfD77AQ9rRxjJ",
-      "bytes": 33755
-    },
-    "wiki/_next/static/chunks/31lp99_r3z7-u.js": {
-      "sha384": "sg6j/3nY0Z8HMquEY5dHMLeMV9+KgDAZifUQ0B+E1Hxxa2XzPUs003I+fMywuPpi",
-      "bytes": 24372
-    },
-    "wiki/_next/static/chunks/3ag3kz6nz3m2j.js": {
-      "sha384": "3ayDJUV/v0EArkVI+Lk+cm1/mth+z44piKKceolzueNjn+dMm8hXeQKIrR8Of1Dk",
-      "bytes": 479
-    },
-    "wiki/_next/static/chunks/3cdu6sjl7_qzc.js": {
-      "sha384": "DvSrhTnIuS3nw434yXNtSwRz0krfQkONhjUAFd5b+a2sy1cwaWCWRVT1n0tOGvtN",
-      "bytes": 192316
-    },
-    "wiki/_next/static/chunks/3gx70rfibgf4r.js": {
-      "sha384": "cn3pDo9EScUwpeaHUFv0JdnjZY5Jsf/mYYelwglCE3Tb6hkygfsvWdu5HYAwgLYK",
-      "bytes": 32567
-    },
-    "wiki/_next/static/chunks/3nwt1fv09vbxd.js": {
-      "sha384": "ox/vs9MJCQfgfCSC+Ea8S7VyqJf/BJqw9QszibFnNIt0GwgE7MWCu9Y7M2OJoroM",
+    "wiki/_next/static/chunks/2qr0g9_eyp68o.js": {
+      "sha384": "Jo2kfd2fnxriA3vnVrcRlBaRFxLcbhaI8YFzCdpVrpQOk670qBD6dYj9QnVHruZP",
       "bytes": 1077
     },
-    "wiki/_next/static/chunks/3qhkl2tich-xp.js": {
-      "sha384": "NZcmvw5pb85u4l+9b5e28eWoyrtR+u8fvRRYLXGsh2e4LWEn/FjuB3WiuRhNEWAv",
-      "bytes": 1769
+    "wiki/_next/static/chunks/2tsy73pmozmf1.css": {
+      "sha384": "qyQ7T111naDWLx+60wgKO1d+2PPKw//NKBICjGQaXoUZ/tPXoqEoxDZwklAv+jq+",
+      "bytes": 132615
     },
-    "wiki/_next/static/chunks/3yun632gz6pcc.js": {
-      "sha384": "JCSHR3uRIDejOMwOqU1mxVs+TsYZ9Tqh93hWrnpc9njOMRb0d2BOzaLvrNxWCmY4",
-      "bytes": 33097
+    "wiki/_next/static/chunks/3h39ete0dcc6v.js": {
+      "sha384": "/7ehr6QyDtOEjAp4fF/B5gHTtjtyXgPvlBNAZ9qj8jSEZgqjuEYjavxw9H78bxej",
+      "bytes": 479
+    },
+    "wiki/_next/static/chunks/3hcg696yt7n09.js": {
+      "sha384": "o7XAao/RM+SQIo02BGsbK1UPJulbZz3p+8b4c7zJoyeys+TE8ytj3ly5/fOrMhE6",
+      "bytes": 164900
+    },
+    "wiki/_next/static/chunks/3lvogm_zvr7od.js": {
+      "sha384": "49n8r1BH2KBnlqTK8H0ctpKm7fYuMsz4NUh/rc0vG3wXfD6+v54bxrAHimQvNKwd",
+      "bytes": 13993
+    },
+    "wiki/_next/static/chunks/3ohwy2xbqm5n5.js": {
+      "sha384": "PycthX6Sl1260QypBIxILZaYwtPD6Z9e2kRWaScOT/pVWMMfDfo1K6pghKnLl+/g",
+      "bytes": 24393
+    },
+    "wiki/_next/static/chunks/3v_ewh513snax.js": {
+      "sha384": "UHP793WCz/fT72DkxOZFL9iypPyaGc5teZytI2K4zp7tQyZhdUDRlAT7j0ehJB+U",
+      "bytes": 70719
+    },
+    "wiki/_next/static/chunks/3zkpijzqt02bj.js": {
+      "sha384": "Yx4ADFq51RURuMaeIVmh+u7eSjujH94UBC4fXeAx+Vc7YXXT9qfWAhAGoGKVLFm9",
+      "bytes": 34195
     },
     "wiki/_next/static/chunks/41q28uhili3fo.js": {
       "sha384": "Hk59u3VORg5SNuCfnjXagXzYF7FvKkTowKpyW8FQAes31+pGoU5sGnrPBdTOotGO",
       "bytes": 1796
     },
-    "wiki/_next/static/chunks/41uhrw00nx-kf.js": {
-      "sha384": "mOcXFwn+UEHfeIAGeKsXbOfdXNoP1XyZxo23IwRqdEobxEBSLc2Npm+BYTPZgfHp",
-      "bytes": 73772
-    },
-    "wiki/_next/static/chunks/42w14c646y53d.js": {
-      "sha384": "e+LEVsqCREx5sFbGdnUy+JVDFOdkVf8M9omvQqYnECD2XJKeTH55b2hzKDEfRX6Q",
-      "bytes": 13821
-    },
-    "wiki/_next/static/chunks/turbopack-3zy1eok9h-4ph.js": {
-      "sha384": "8JpOF9iTlkRTXKJxWymHwkzxtpYzGRRTtmfqmWvK5ioao4IMGjOaNCfAHO/l4+LL",
-      "bytes": 11338
+    "wiki/_next/static/chunks/turbopack-3nji5dqvbc2cf.js": {
+      "sha384": "QfhQ5nBe2PRCQ51di6AQ1/G/6j+fjhLCfJhAIhjT6ChFyQ//U/sULo9qs9HI67T7",
+      "bytes": 11282
     },
     "wiki/_next/static/media/KaTeX_AMS-Regular.10y3kupq4t663.woff": {
       "sha384": "zzv6YlTIK2GVTGQkpvc0NSYe9dA7KZXEW2BvczWfxlIh461ItqQm6tLVCPwdqbIY",
@@ -423,18 +435,6 @@
     "wiki/_next/static/media/tickets_page.3wm7j_ywkp3qv.webp": {
       "sha384": "G7LGCf1zcqpiKvaYA9B2Z/DD35Me9mbyheS2O5vSS/pG1qeGeuGo/M1fEilMTyp1",
       "bytes": 77164
-    },
-    "wiki/_next/static/oqOMcDL-42NPgQPEzTfrQ/_buildManifest.js": {
-      "sha384": "Bigzb13elSGyXuDHftOaK++4n6pt+bAD1qJJMxytY5n6vb4NY6C9AnptcQnOt6So",
-      "bytes": 364
-    },
-    "wiki/_next/static/oqOMcDL-42NPgQPEzTfrQ/_clientMiddlewareManifest.js": {
-      "sha384": "FydDAC1UDIxpwcrmue95P5vRCO20eynViUoChMeytNUbCT3HHGva5hPDru9bl5H+",
-      "bytes": 96
-    },
-    "wiki/_next/static/oqOMcDL-42NPgQPEzTfrQ/_ssgManifest.js": {
-      "sha384": "jnCHeoDJknyh1Uc1Amkm2k7/m4ljprA2WG15tfzmCtoLmMUX+2kUgvNSxYe1ikOK",
-      "bytes": 111
     }
   }
 }

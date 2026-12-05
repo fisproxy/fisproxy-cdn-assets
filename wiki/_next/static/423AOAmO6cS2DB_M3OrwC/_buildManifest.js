@@ -3,7 +3,7 @@ self.__BUILD_MANIFEST = {
     "afterFiles": [],
     "beforeFiles": [
       {
-        "source": "/gh/fisproxy/fisproxy-cdn-assets@wiki-ca790ad/wiki/_next/:path+",
+        "source": "/gh/fisproxy/fisproxy-cdn-assets@wiki-789780c/wiki/_next/:path+",
         "destination": "/_next/:path+"
       }
     ],
